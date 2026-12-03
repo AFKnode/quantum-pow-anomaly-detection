@@ -1,0 +1,35 @@
+
+in-world | 7 days, 15 miners | n = 30 seeds
+  recall           quantum   0.689 | rbf   0.464 | diff  +0.225 [+0.180, +0.268] | p = 0.0000
+  precision        quantum   0.700 | rbf   0.636 | diff  +0.065 [+0.023, +0.105] | p = 0.0093
+  fpr              quantum   0.033 | rbf   0.028 | diff  +0.005 [-0.001, +0.011] | p = 0.3695
+  early_warning_h  quantum  20.467 | rbf  31.467 | diff -11.000 [-16.733, -5.667] | p = 0.0015
+  fit_s            quantum   4.533 | rbf   0.035 | diff  +4.498 [+4.424, +4.576] | p = 0.0000
+
+in-world | 14 days, 30 miners | n = 30 seeds
+  recall           quantum   0.473 | rbf   0.291 | diff  +0.183 [+0.141, +0.222] | p = 0.0000
+  precision        quantum   0.597 | rbf   0.447 | diff  +0.149 [+0.102, +0.193] | p = 0.0000
+  fpr              quantum   0.016 | rbf   0.019 | diff  -0.003 [-0.007, -0.000] | p = 0.1403
+  early_warning_h  quantum  17.800 | rbf  40.467 | diff -22.667 [-30.333, -15.033] | p = 0.0004
+  fit_s            quantum  13.308 | rbf   0.327 | diff +12.981 [+12.729, +13.251] | p = 0.0000
+
+in-world | 21 days, 60 miners | n = 30 seeds
+  recall           quantum   0.292 | rbf   0.220 | diff  +0.072 [+0.008, +0.128] | p = 0.0577
+  precision        quantum   0.401 | rbf   0.258 | diff  +0.143 [+0.113, +0.172] | p = 0.0000
+  fpr              quantum   0.013 | rbf   0.016 | diff  -0.004 [-0.006, -0.002] | p = 0.0024
+  early_warning_h  quantum  16.867 | rbf  48.167 | diff -31.300 [-38.000, -24.033] | p = 0.0000
+  fit_s            quantum  16.856 | rbf   0.353 | diff +16.503 [+16.273, +16.735] | p = 0.0000
+
+no pre-attack tests | 14 days, 30 miners | n = 30 seeds
+  recall           quantum   0.527 | rbf   0.219 | diff  +0.308 [+0.294, +0.322] | p = 0.0000
+  precision        quantum   0.504 | rbf   0.281 | diff  +0.223 [+0.206, +0.240] | p = 0.0000
+  fpr              quantum   0.022 | rbf   0.024 | diff  -0.002 [-0.003, -0.001] | p = 0.0197
+  early_warning_h  quantum  18.400 | rbf  23.533 | diff  -5.133 [-10.734, +0.133] | p = 0.1235
+  fit_s            quantum  13.246 | rbf   0.315 | diff +12.931 [+12.730, +13.147] | p = 0.0000
+
+train 7d/15 -> test 14d/30 | 14 days, 30 miners | n = 30 seeds
+  recall           quantum   0.880 | rbf   0.729 | diff  +0.150 [+0.139, +0.162] | p = 0.0000
+  precision        quantum   0.111 | rbf   0.173 | diff  -0.061 [-0.065, -0.058] | p = 0.0000
+  fpr              quantum   0.309 | rbf   0.153 | diff  +0.155 [+0.150, +0.161] | p = 0.0000
+  early_warning_h  quantum  54.500 | rbf  54.500 | diff  +0.000 [+0.000, +0.000] | p = 1.0000
+  fit_s            quantum   4.459 | rbf   0.037 | diff  +4.422 [+4.353, +4.490] | p = 0.0000
